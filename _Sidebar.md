@@ -5,4 +5,7 @@
 <li><strong><a href="/simlu/voxelshop/wiki/Frames" class="wiki-page-link">Frames</a></strong></li>
 <li><strong><a href="/simlu/voxelshop/wiki/Colors" class="wiki-page-link">Colors</a></strong></li>
 <li><strong><a href="/simlu/voxelshop/wiki/Animation" class="wiki-page-link">Animation</a></strong></li>
+
+<li><strong><a href="/simlu/voxelshop/wiki/Import" class="wiki-page-link">Import</a></strong></li>
+<li><strong><a href="/simlu/voxelshop/wiki/Export" class="wiki-page-link">Export</a></strong></li>
 </ul>
