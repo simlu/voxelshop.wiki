@@ -1,0 +1,1 @@
+TODO: Talk about misc settings that don't fit into any other category.
