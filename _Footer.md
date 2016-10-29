@@ -1,1 +1,1 @@
-<p align="center"><img src='https://blackflux.com/sites/all/themes/blackflux/img/logo.png' /></p>
+<p align='center'><a href='https://github.com/simlu/voxelshop/wiki'>Home</a> | <a href='https://blackflux.com/node/11'>Download</a></p>
