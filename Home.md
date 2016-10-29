@@ -1,1 +1,1 @@
-Welcome to the voxelshop wiki!
+TODO: What is VoxelShop, what has it been used for, what are limitations, where is it going
