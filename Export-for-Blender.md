@@ -1,0 +1,1 @@
+TODO: Document how to export for blender and how to make sure things are displayed nicely in blender
