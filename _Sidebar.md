@@ -2,5 +2,7 @@
 <li><strong><a href="/simlu/voxelshop/wiki" class="wiki-page-link">Home</a></strong></li>
 <li><strong><a href="/simlu/voxelshop/wiki/Getting-Started" class="wiki-page-link">Getting Started</a></strong</li>
 <li><strong><a href="/simlu/voxelshop/wiki/Tools" class="wiki-page-link">Tools</a></strong></li>
+<li><strong><a href="/simlu/voxelshop/wiki/Frames" class="wiki-page-link">Frames</a></strong></li>
+<li><strong><a href="/simlu/voxelshop/wiki/Colors" class="wiki-page-link">Colors</a></strong></li>
 <li><strong><a href="/simlu/voxelshop/wiki/Animation" class="wiki-page-link">Animation</a></strong></li>
 </ul>
