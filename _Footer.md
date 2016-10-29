@@ -1,1 +1,1 @@
-![BlackFlux](https://blackflux.com/sites/all/themes/blackflux/img/logo.png)
+<div style="text-align:center"><img src='https://blackflux.com/sites/all/themes/blackflux/img/logo.png'></div>
