@@ -1,0 +1,1 @@
+TODO: Document various options to select colors, reference tools and frames that can be used to select and change colors.
