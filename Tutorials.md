@@ -2,7 +2,7 @@ This tutorials section tries to reference all knowledge sources related to Voxel
 
 If you create or know any, not already listed, please provide them to be added.
 
-## Blog
+## Forum
 
 Using Blender with VoxelShop - 
 https://blackflux.com/forums/viewtopic.php?f=9&t=108
