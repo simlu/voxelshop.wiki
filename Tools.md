@@ -46,7 +46,8 @@ Select the background color for the viewing ports, i.e. side views and 3D View. 
 
 The color selection is done with a predefined color wheel.
 
-## Camera Tool
+## Edition Tools
+### Camera Tool
 If this tool is selected, the camera is always enabled (otherwise it is only enabled if you click the background or hold CTRL).
 
 |Key|Description|
@@ -103,6 +104,9 @@ Change the color of the clicked voxel into the currently selected color.
 |**SHIFT + LMC**| Draw out an area to set the color/texture of all voxels in that area.
 |**SHIFT + RMC**| Like LMC, but only considers voxels in **the selected layer**.|
 
+## Selection Tools
+VoxelShop provides multiple selection and copy/paste/move features.
+
 ### Select Tool
 This tool allows you to select many voxels at once. Selected voxels can be batch processed using the selection tool bar.
 
@@ -115,8 +119,23 @@ This tool allows you to select many voxels at once. Selected voxels can be batch
 |**SHIFT + LMP + Drag**| Draw out an area to select all voxels inside it.|
 |**SHIFT + RMP + Drag**| Draw out an area to deselect all voxels inside it.|
 
-### Color Palette Window
-- Use WASD to move between colors. 
-- Unlock and use CTRL + LMC to set/overwrite a color and CTRL + RMC to erase a color
-- Export and import should be intuitive
-- Import only considers the first 50x50 pixel of the image (that should be more than enough)
+### Cut Selection
+Copy and delete the selected, visible voxels.
+
+### Copy Selection
+Copy the selected, visible voxels.
+
+### Paste Voxel
+Paste previously copied voxels into the currently selected layer.
+
+### Move Selection
+By dragging the selection with the mouse or using the arrow and page keys (default shortcuts), the visible selection can be moved. This action finalized the moving.
+
+### Clone Selection
+By dragging the selection with the mouse or using the arrow and page keys (default shortcuts), the selection can be moved. This action clones the visible selection to the new position instead of moving it.
+
+### Deselect Selection
+This action deselects all currently selected and visible voxels.
+
+### Delete Selection
+This action deletes the visible and selected voxels.
