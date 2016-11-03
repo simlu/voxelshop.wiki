@@ -47,12 +47,14 @@ Select the background color for the viewing ports, i.e. side views and 3D View. 
 The color selection is done with a predefined color wheel.
 
 ## Camera Tool
+If this tool is selected, the camera is always enabled (otherwise it is only enabled if you click the background or hold CTRL).
+
 |Key|Description|
 |:--:|---|
-|**LMC**|Rotates view around current rotation center (main view), moves view (side view).|
+|**LMC**|Rotates view around current rotation center (3D View), moves view (side view).|
 |**RMC**| Moves camera up/down along y-axis (main view).|
 |**SHIFT + LMC**| Aligns all side views to the clicked voxel.|
-|**SHIFT + RMC**| As LMC, but also sets the rotation point of the main view to the clicked voxel. You can reset the rotation point in the toolbar of the main view.|
+|**SHIFT + RMC**| As LMC, but also sets the rotation point of the 3D View to the clicked voxel. You can reset the rotation point in the toolbar of the 3D View.|
 
 ### Draw Tool
 |Key|Description|
@@ -71,6 +73,8 @@ The color selection is done with a predefined color wheel.
 |**SHIFT + RMC**| Draw out an area and erase all voxels that are inside and also in **the selected layer**.|
 
 ### Color Picker
+This tool allows you to select a color from existing voxels.
+
 |Key|Description|
 |:--:|---|
 |**LMC**| Select color/texture of clicked voxel.|
@@ -79,6 +83,8 @@ The color selection is done with a predefined color wheel.
 |**SHIFT + RMC**| Like LMC, but each unique color is only used once.|
 
 ### Flood Fill
+Recolor all voxels that have the same color as the selected one using the currently selected color.
+
 |Key|Description|
 |:--:|---|
 |**LMC**| Fill all attached voxels with the same color with the selected color.|
@@ -88,6 +94,8 @@ The color selection is done with a predefined color wheel.
 Note: In side view this works layerwise
 
 ### Color Changer Tool
+Change the color of the clicked voxel into the currently selected color.
+
 |Key|Description|
 |:--:|---|
 |**LMC**| Change the color/texture of the clicked voxel. If the texture is already the selected one for the clicked side of the voxel, is is rotated.|
@@ -96,6 +104,8 @@ Note: In side view this works layerwise
 |**SHIFT + RMC**| Like LMC, but only considers voxels in **the selected layer**.|
 
 ### Select Tool
+This tool allows you to select many voxels at once. Selected voxels can be batch processed using the selection tool bar.
+
 |Key|Description|
 |:--:|---|
 |**LMC**| Select clicked voxel.|
