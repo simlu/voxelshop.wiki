@@ -1,4 +1,4 @@
-This section provides all the default action key assignments.
+This section provides all the default action key assignments. All keys can be freely bound in the shortcut manager.
 
 |Key|Description|
 |---|---|
