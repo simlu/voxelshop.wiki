@@ -139,3 +139,54 @@ This action deselects all currently selected and visible voxels.
 
 ### Delete Selection
 This action deletes the visible and selected voxels.
+
+### Expand Selection
+This action expands the selection to all Voxel with the same color as any currently selected Voxel. If no Voxel is selected it uses the currently selected color. Works across layers.
+
+### Recolor Selection
+This action colors all selected, visible voxels using the currently selected color.
+
+### Retexture Selection
+This action textures all selected, visible voxels with the currently selected texture. If no texture is selected all textures are removed (and the color of the voxel is displayed again).
+
+## Layers Tools
+
+### Select Layer
+This action selects all voxels in the current layer.
+
+### Move to New Layer
+This action creates a new layer and moves all visible, selected voxels into it.
+
+## Rotation Tools
+
+### Rotate Around X Axis
+This button allows you to rotate the selection by 90, 180 or 270 degrees around the X axis and the weighted center.
+
+Note: The color of this button corresponds to the axis displayed in the view windows.
+
+### Rotate Around Y Axis
+This button allows you to rotate the selection by 90, 180 or 270 degrees around the Y axis and the weighted center.
+
+Note: The color of this button corresponds to the axis displayed in the view windows.
+
+### Rotate Around Z Axis
+This button allows you to rotate the selection by 90, 180 or 270 degrees around the Z axis and the weighted center.
+
+Note: The color of this button corresponds to the axis displayed in the view windows.
+
+## Mirror Tools
+
+### Mirror Against YZ Plane
+This action mirrors the selection against the YZ plane and the weighted center.
+
+Note: The color of this button corresponds to the axis displayed in the view windows.
+
+### Mirror Against XZ Plane
+This action mirrors the selection against the XZ plane and the weighted center.
+
+Note: The color of this button corresponds to the axis displayed in the view windows.
+
+### Mirror Against XY Plane
+This action mirrors the selection against the XY plane and the weighted center.
+
+Note: The color of this button corresponds to the axis displayed in the view windows.
