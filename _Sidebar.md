@@ -9,7 +9,7 @@
 <li><strong><a href="/simlu/voxelshop/wiki/Import" class="wiki-page-link">Import</a></strong></li>
 <li><strong><a href="/simlu/voxelshop/wiki/Export" class="wiki-page-link">Export</a></strong></li>
 
-<li><strong><a href="/simlu/voxelshop/wiki/Keys" class="wiki-page-link">Keys</a></strong></li>
+<li><strong><a href="/simlu/voxelshop/wiki/Shortcuts" class="wiki-page-link">Shortcuts</a></strong></li>
 
 <li><strong><a href="/simlu/voxelshop/wiki/Tutorials" class="wiki-page-link">Tutorials</a></strong></li>
 </ul>
