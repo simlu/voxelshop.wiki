@@ -1,4 +1,4 @@
-This section provides all the default action key assignments. All keys can be freely bound in the shortcut manager.
+This section provides all the default action key assignments. All keys can be freely bound in the shortcut manager.Note that frame shortcuts are only available when the corresponding frame is active.
 
 |Key|Description|
 |---|---|
