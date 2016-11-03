@@ -24,6 +24,28 @@ Change the rendering quality.
 
 The low quality is much faster, but the detail quality is not as good. This is especially visible when displaying the voxel edges.
 
+### Outline Edges
+This flag outlines the edges of your voxels.
+
+This is useful for distinguishing voxels better. The edges look better if the high rendering quality is selected.
+
+### Bounding Box
+Toggle the bounding box.
+
+The bounding box allows you to draw directly into the 3D View and can be helpful to get the distances right for smaller objects.
+
+The size of the bounding box can be adjusted in all three dimensions with the arrow bellow 
+the icon.
+
+### Mirror Flag
+If this flag is active, every action that affects voxels is mirrored. This is useful for creating symmetric objects.
+**IMPORTANT**: The feature is still experimental.
+
+### Background Color
+Select the background color for the viewing ports, i.e. side views and 3D View. This is helpful to get better contrast between the voxels and the background.
+
+The color selection is done with a predefined color wheel.
+
 ## Camera Tool
 |Key|Description|
 |:--:|---|
