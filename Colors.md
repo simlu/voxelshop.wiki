@@ -3,7 +3,7 @@ VoxelShop provides color modification for the scene's background and model.
 ## Background Color
 IMG Allows to select the background color for the viewing ports, i.e. side views and 3D View. This is helpful to get better contrast between the voxels and the background.
 
-## Model Color
+## Model Color - Frames
 The color model can be defined with multiple tools.
 
 ### Quick Color Chooser
@@ -45,6 +45,8 @@ This windows allows you to enter a color as a hex value. You can even enter shor
 ### Color Adjuster Window
 IMG
 This windows allows you to adjust the colors of all selected Voxel.
+
+## Model Color - Tools
 
 ### Color Picker Tool
 IMG This tool allows you to select a color from existing voxels.
