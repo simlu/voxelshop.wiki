@@ -79,3 +79,8 @@ IMG This action will move the currently selected layer one row down.
 IMG This action will move the currently selected layer one row up.
 IMG This action will delete the currently selected layer.
 IMG This action will add a new layer. You can rename layers by double clicking their name.
+
+## Shortcut Manager
+This sub-window allows you to freely bind all your shortcuts. It is organized by sub-window. Shortcuts that always work are listed in the "Global" tab. Shortcuts that only work when the corresponding sub-window is active are listed in their separate tabs.
+
+The shortcuts are not restricted to include modifies, so you can even bind single letters. Shortcuts can be easily changed by double clicking them and then pressing the desired, available shortcut.
