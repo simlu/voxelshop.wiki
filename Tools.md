@@ -151,6 +151,9 @@ This action textures all selected, visible voxels with the currently selected te
 
 ## Layers Tools
 
+### Select All Voxels
+![Select All](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/select_layer.png?raw=true)
+
 ### Select Layer
 This action selects all voxels in the current layer.
 
