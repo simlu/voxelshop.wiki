@@ -19,26 +19,26 @@ While working on voxels, the dynamic lighting is usually preferred.
 
 Modes can be toggled with .
 
-### Render Quality
-![Render Quality](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/option_bar/quality.png) Change the rendering quality.
+### ![Render Quality](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/option_bar/quality.png) Render Quality
+ Change the rendering quality.
 
 The low quality is much faster, but the detail quality is not as good. This is especially visible when displaying the voxel edges.
 
-### Outline Edges
-![Outline Edges](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/option_bar/grid.png) This flag outlines the edges of your voxels.
+### ![Outline Edges](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/option_bar/grid.png) Outline Edges
+ This flag outlines the edges of your voxels.
 
 This is useful for distinguishing voxels better. The edges look better if the high rendering quality is selected.
 
-### Bounding Box
-![Bounding Box](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/option_bar/boundingBox.png) Toggle the bounding box.
+### ![Bounding Box](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/option_bar/boundingBox.png) Bounding Box
+ Toggle the bounding box.
 
 The bounding box allows you to draw directly into the 3D View and can be helpful to get the distances right for smaller objects.
 
 The size of the bounding box can be adjusted in all three dimensions with the arrow bellow 
 the icon.
 
-### Mirror Flag
-![Mirror Flag](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/option_bar/mirrorflag.png) If this flag is active, every action that affects voxels is mirrored. This is useful for creating symmetric objects.
+### ![Mirror Flag](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/option_bar/mirrorflag.png) Mirror Flag
+ If this flag is active, every action that affects voxels is mirrored. This is useful for creating symmetric objects.
 **IMPORTANT**: The feature is still experimental.
 
 ### Background Color
@@ -47,8 +47,8 @@ the icon.
 The color selection is done with a predefined color wheel.
 
 ## Edition Tools
-### Camera Tool
-![Camera Tool](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/view.png?raw=true) If this tool is selected, the camera is always enabled (otherwise it is only enabled if you click the background or hold CTRL).
+### ![Camera Tool](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/view.png?raw=true) Camera Tool
+ If this tool is selected, the camera is always enabled (otherwise it is only enabled if you click the background or hold CTRL).
 
 |Key|Description|
 |:--:|---|
@@ -57,9 +57,8 @@ The color selection is done with a predefined color wheel.
 |**SHIFT + LMC**| Aligns all side views to the clicked voxel.|
 |**SHIFT + RMC**| As LMC, but also sets the rotation point of the 3D View to the clicked voxel. You can reset the rotation point in the toolbar of the 3D View.|
 
-### Draw Tool
-![Draw Tool](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/draw.png) 
-
+### ![Draw Tool](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/draw.png) Draw Tool
+ 
 |Key|Description|
 |:--:|---|
 |**LMC**| Draws a voxel with the current color/texture.|
@@ -67,8 +66,7 @@ The color selection is done with a predefined color wheel.
 |**SHIFT + LMC**| Draws out an area and fills it with voxel. |
 |**SHIFT + RMC**| Draws out an area and erases all voxels inside.|
 
-### Erase Tool
-![Erase Tool](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/erase.png) 
+### ![Erase Tool](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/erase.png)Erase Tool
 
 |Key|Description|
 |:--:|---|
@@ -77,8 +75,8 @@ The color selection is done with a predefined color wheel.
 |**SHIFT + LMC**| Draw out an area and erase all voxels inside.|
 |**SHIFT + RMC**| Draw out an area and erase all voxels that are inside and also in **the selected layer**.|
 
-### Color Picker
-![Color Picker](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/color_picker.png) This tool allows you to select a color from existing voxels.
+### ![Color Picker](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/color_picker.png) Color Picker
+ This tool allows you to select a color from existing voxels.
 
 |Key|Description|
 |:--:|---|
@@ -87,8 +85,8 @@ The color selection is done with a predefined color wheel.
 |**SHIFT + LMC**| Draw out an area to select the (weighted) average color of all voxels inside.|
 |**SHIFT + RMC**| Like LMC, but each unique color is only used once.|
 
-### Flood Fill
-![Flood Fill](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/floodfill.png) Recolor all voxels that have the same color as the selected one using the currently selected color.
+### ![Flood Fill](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/floodfill.png) Flood Fill
+ Recolor all voxels that have the same color as the selected one using the currently selected color.
 
 |Key|Description|
 |:--:|---|
@@ -98,8 +96,8 @@ The color selection is done with a predefined color wheel.
 |**SHIFT + RMC**| Fill all voxels with the same color and in **the selected layer** with the selected color.|
 Note: In side view this works layerwise
 
-### Color Changer Tool
-![Color Change](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/color_changer.png) Change the color of the clicked voxel into the currently selected color.
+### ![Color Change](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/color_changer.png) Color Changer Tool
+ Change the color of the clicked voxel into the currently selected color.
 
 |Key|Description|
 |:--:|---|
@@ -111,8 +109,8 @@ Note: In side view this works layerwise
 ## Selection Tools
 VoxelShop provides multiple selection and copy/paste/move features.
 
-### Select Tool
-![Select](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/select_tool.png) This tool allows you to select many voxels at once. Selected voxels can be batch processed using the selection tool bar.
+### ![Select](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/select_tool.png) Select Tool
+ This tool allows you to select many voxels at once. Selected voxels can be batch processed using the selection tool bar.
 
 |Key|Description|
 |:--:|---|
@@ -123,78 +121,77 @@ VoxelShop provides multiple selection and copy/paste/move features.
 |**SHIFT + LMP + Drag**| Draw out an area to select all voxels inside it.|
 |**SHIFT + RMP + Drag**| Draw out an area to deselect all voxels inside it.|
 
-### Cut Selection
-![Cut Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/cut.png)Copy and delete the selected, visible voxels.
+### ![Cut Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/cut.png) Cut Selection
+Copy and delete the selected, visible voxels.
 
-### Copy Selection
-![Copy Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/copy.png) Copy the selected, visible voxels.
+### ![Copy Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/copy.png) Copy Selection
+ Copy the selected, visible voxels.
 
-### Paste Voxel
-![Paste Voxel](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/paste.png) Paste previously copied voxels into the currently selected layer.
+### ![Paste Voxel](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/paste.png) Paste Voxel
+ Paste previously copied voxels into the currently selected layer.
 
-### Move Selection
-![Move Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/finalize_move.png) By dragging the selection with the mouse or using the arrow and page keys (default shortcuts), the visible selection can be moved. This action finalized the moving.
+### ![Move Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/finalize_move.png) Move Selection
+ By dragging the selection with the mouse or using the arrow and page keys (default shortcuts), the visible selection can be moved. This action finalized the moving.
 
-### Clone Selection
-![Clone Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/finalize_move_as_copy.png) By dragging the selection with the mouse or using the arrow and page keys (default shortcuts), the selection can be moved. This action clones the visible selection to the new position instead of moving it.
+### ![Clone Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/finalize_move_as_copy.png) Clone Selection
+ By dragging the selection with the mouse or using the arrow and page keys (default shortcuts), the selection can be moved. This action clones the visible selection to the new position instead of moving it.
 
-### Deselect Selection
-![Deselect Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/deselect.png) This action deselects all currently selected and visible voxels.
+### ![Deselect Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/deselect.png)  Deselect Selection
+This action deselects all currently selected and visible voxels.
 
-### Delete Selection
-![Delete Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/delete_select.png) This action deletes the visible and selected voxels.
+### ![Delete Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/delete_select.png) Delete Selection
+ This action deletes the visible and selected voxels.
 
-### Expand Selection
-![Expand Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/expand_selection.png) This action expands the selection to all Voxel with the same color as any currently selected Voxel. If no Voxel is selected it uses the currently selected color. Works across layers.
+### ![Expand Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/expand_selection.png) Expand Selection
+ This action expands the selection to all Voxel with the same color as any currently selected Voxel. If no Voxel is selected it uses the currently selected color. Works across layers.
 
 ### Recolor Selection
 ![Recolor Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/recolor.png) This action colors all selected, visible voxels using the currently selected color.
 
-### Retexture Selection
-![Retexture Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/retexture.png) This action textures all selected, visible voxels with the currently selected texture. If no texture is selected all textures are removed (and the color of the voxel is displayed again).
+### ![Retexture Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/retexture.png) Retexture Selection
+ This action textures all selected, visible voxels with the currently selected texture. If no texture is selected all textures are removed (and the color of the voxel is displayed again).
 
 ## Layers Tools
 
-### Select All Voxels
-![Select All](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/select_layer.png?raw=true)
+### ![Select All](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/select_layer.png?raw=true) Select All Voxels
 
-### Select Layer
-![Select Layer](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/select_layer.png?raw=true)This action selects all voxels in the current layer.
+### ![Select Layer](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/select_layer.png?raw=true) Select Layer
+This action selects all voxels in the current layer.
 
-### Move to New Layer
-![Move to new layer](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/as_new_layer.png?raw=true)
+### ![Move to new layer](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/as_new_layer.png?raw=true) Move to New Layer
+
 This action creates a new layer and moves all visible, selected voxels into it.
 
 ## Rotation Tools
 
-### Rotate Around X Axis
-![Rotate X](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/rotate/rotatex.png?raw=true) This button allows you to rotate the selection by 90, 180 or 270 degrees around the X axis and the weighted center.
+### ![Rotate X](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/rotate/rotatex.png?raw=true) Rotate Around X Axis
+ This button allows you to rotate the selection by 90, 180 or 270 degrees around the X axis and the weighted center.
 
 Note: The color of this button corresponds to the axis displayed in the view windows.
 
-### Rotate Around Y Axis
-![Rotate Y](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/rotate/rotatey.png?raw=true) This button allows you to rotate the selection by 90, 180 or 270 degrees around the Y axis and the weighted center.
+### ![Rotate Y](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/rotate/rotatey.png?raw=true) Rotate Around Y Axis
+ This button allows you to rotate the selection by 90, 180 or 270 degrees around the Y axis and the weighted center.
 
 Note: The color of this button corresponds to the axis displayed in the view windows.
 
-### Rotate Around Z Axis
-![Rotate Z](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/rotate/rotatez.png?raw=true) This button allows you to rotate the selection by 90, 180 or 270 degrees around the Z axis and the weighted center.
+### ![Rotate Z](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/rotate/rotatez.png?raw=true)  Rotate Around Z Axis
+This button allows you to rotate the selection by 90, 180 or 270 degrees around the Z axis and the weighted center.
 
 Note: The color of this button corresponds to the axis displayed in the view windows.
 
 ## Mirror Tools
 
-### Mirror Against YZ Plane
-![Mirror X](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/mirror/mirrorx.png?raw=true) This action mirrors the selection against the YZ plane and the weighted center.
+### ![Mirror X](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/mirror/mirrorx.png?raw=true) Mirror Against YZ Plane
+ This action mirrors the selection against the YZ plane and the weighted center.
 
 Note: The color of this button corresponds to the axis displayed in the view windows.
 
-### Mirror Against XZ Plane
-![Mirror Y](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/mirror/mirrory.png?raw=true) This action mirrors the selection against the XZ plane and the weighted center.
+### ![Mirror Y](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/mirror/mirrory.png?raw=true) Mirror Against XZ Plane
+ This action mirrors the selection against the XZ plane and the weighted center.
 
 Note: The color of this button corresponds to the axis displayed in the view windows.
 
-### Mirror Against XY Plane
-![Mirror Z](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/mirror/mirrorz.png?raw=true) This action mirrors the selection against the XY plane and the weighted center.
+### ![Mirror Z](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/mirror/mirrorz.png?raw=true) Mirror Against XY Plane
+ This action mirrors the selection against the XY plane and the weighted center.
 
 Note: The color of this button corresponds to the axis displayed in the view windows.
