@@ -23,19 +23,25 @@ IMG
 This window allows you to quickly select a color. You can select the hue on the right. The selected color is outlined with a circle.
 
 ### Color Slider
+IMG
 This window allows you to select your current color by using different color models and sliders. The three color models that can be used are CMYK, HSB and RGB.
 
 #### RGB Tab
+IMG
 This tab contains the three sliders Red, Green and Blue which form the RGB color model.
 
 #### CMYK Tab
+IMG
 This tab contains the four sliders Cyan, Magenta, Yellow and Key (Black) which form the CMYK color model.
 
 #### HSB Tab
+IMG
 This tab contains the three sliders Hue, Saturation and Brightness which form the HSB color model.
 
 ### Hex Picker Window
+IMG
 This windows allows you to enter a color as a hex value. You can even enter shortened hex values, e.g. AA or FFF.
 
 ### Color Adjuster Window
+IMG
 This windows allows you to adjust the colors of all selected Voxel.
