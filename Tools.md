@@ -155,41 +155,42 @@ This action textures all selected, visible voxels with the currently selected te
 ![Select All](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/select_layer.png?raw=true)
 
 ### Select Layer
-This action selects all voxels in the current layer.
+![Select Layer](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/select_layer.png?raw=true)This action selects all voxels in the current layer.
 
 ### Move to New Layer
+![Move to new layer](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/as_new_layer.png?raw=true)
 This action creates a new layer and moves all visible, selected voxels into it.
 
 ## Rotation Tools
 
 ### Rotate Around X Axis
-This button allows you to rotate the selection by 90, 180 or 270 degrees around the X axis and the weighted center.
+![Rotate X](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/rotate/rotatex.png?raw=true) This button allows you to rotate the selection by 90, 180 or 270 degrees around the X axis and the weighted center.
 
 Note: The color of this button corresponds to the axis displayed in the view windows.
 
 ### Rotate Around Y Axis
-This button allows you to rotate the selection by 90, 180 or 270 degrees around the Y axis and the weighted center.
+![Rotate Y](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/rotate/rotatey.png?raw=true) This button allows you to rotate the selection by 90, 180 or 270 degrees around the Y axis and the weighted center.
 
 Note: The color of this button corresponds to the axis displayed in the view windows.
 
 ### Rotate Around Z Axis
-This button allows you to rotate the selection by 90, 180 or 270 degrees around the Z axis and the weighted center.
+![Rotate Z](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/rotate/rotatez.png?raw=true) This button allows you to rotate the selection by 90, 180 or 270 degrees around the Z axis and the weighted center.
 
 Note: The color of this button corresponds to the axis displayed in the view windows.
 
 ## Mirror Tools
 
 ### Mirror Against YZ Plane
-This action mirrors the selection against the YZ plane and the weighted center.
+![Mirror X](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/mirror/mirrorx.png?raw=true) This action mirrors the selection against the YZ plane and the weighted center.
 
 Note: The color of this button corresponds to the axis displayed in the view windows.
 
 ### Mirror Against XZ Plane
-This action mirrors the selection against the XZ plane and the weighted center.
+![Mirror Y](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/mirror/mirrory.png?raw=true) This action mirrors the selection against the XZ plane and the weighted center.
 
 Note: The color of this button corresponds to the axis displayed in the view windows.
 
 ### Mirror Against XY Plane
-This action mirrors the selection against the XY plane and the weighted center.
+![Mirror Z](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/mirror/mirrorz.png?raw=true) This action mirrors the selection against the XY plane and the weighted center.
 
 Note: The color of this button corresponds to the axis displayed in the view windows.
