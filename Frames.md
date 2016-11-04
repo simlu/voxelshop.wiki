@@ -64,6 +64,8 @@ IMG allows to remove any interior Voxel. This will usually result in smaller exp
 Multiple frames are related to color definition and management. You can find details [here](Colors).
 
 ## Layers
+IMG
+
 3D model creation is made usually with multiple parts and the process is easier with this separation feature. In VoxelShop, this is called **Layer**.
 
 You can create multiple layers and restrict tool usage to selected layer.
@@ -81,6 +83,8 @@ IMG This action will delete the currently selected layer.
 IMG This action will add a new layer. You can rename layers by double clicking their name.
 
 ## Shortcut Manager
+IMG
+
 This sub-window allows you to freely bind all your shortcuts. It is organized by sub-window. Shortcuts that always work are listed in the "Global" tab. Shortcuts that only work when the corresponding sub-window is active are listed in their separate tabs.
 
 The shortcuts are not restricted to include modifies, so you can even bind single letters. Shortcuts can be easily changed by double clicking them and then pressing the desired, available shortcut.
