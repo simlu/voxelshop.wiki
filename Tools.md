@@ -17,20 +17,20 @@ Choose between two different light modes:
 
 While working on voxels, the dynamic lighting is usually preferred.
 
-Modes can be toggled with ![Dynamic Lighting](images/bars/option_bar/light.png).
+Modes can be toggled with ![Dynamic Lighting](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/option_bar/light.png).
 
 ### Render Quality
-Change the rendering quality.
+![Render Quality](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/option_bar/quality.png) Change the rendering quality.
 
 The low quality is much faster, but the detail quality is not as good. This is especially visible when displaying the voxel edges.
 
 ### Outline Edges
-This flag outlines the edges of your voxels.
+![Outline Edges](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/option_bar/grid.png) This flag outlines the edges of your voxels.
 
 This is useful for distinguishing voxels better. The edges look better if the high rendering quality is selected.
 
 ### Bounding Box
-Toggle the bounding box.
+![Bounding Box](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/option_bar/boundingBox.png) Toggle the bounding box.
 
 The bounding box allows you to draw directly into the 3D View and can be helpful to get the distances right for smaller objects.
 
@@ -38,17 +38,17 @@ The size of the bounding box can be adjusted in all three dimensions with the ar
 the icon.
 
 ### Mirror Flag
-If this flag is active, every action that affects voxels is mirrored. This is useful for creating symmetric objects.
+![Mirror Flag](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/option_bar/mirrorflag.png) If this flag is active, every action that affects voxels is mirrored. This is useful for creating symmetric objects.
 **IMPORTANT**: The feature is still experimental.
 
 ### Background Color
-Select the background color for the viewing ports, i.e. side views and 3D View. This is helpful to get better contrast between the voxels and the background.
+![]() Select the background color for the viewing ports, i.e. side views and 3D View. This is helpful to get better contrast between the voxels and the background.
 
 The color selection is done with a predefined color wheel.
 
 ## Edition Tools
 ### Camera Tool
-If this tool is selected, the camera is always enabled (otherwise it is only enabled if you click the background or hold CTRL).
+![Camera Tool](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/view.png?raw=true) If this tool is selected, the camera is always enabled (otherwise it is only enabled if you click the background or hold CTRL).
 
 |Key|Description|
 |:--:|---|
@@ -58,6 +58,8 @@ If this tool is selected, the camera is always enabled (otherwise it is only ena
 |**SHIFT + RMC**| As LMC, but also sets the rotation point of the 3D View to the clicked voxel. You can reset the rotation point in the toolbar of the 3D View.|
 
 ### Draw Tool
+![Draw Tool](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/draw.png) 
+
 |Key|Description|
 |:--:|---|
 |**LMC**| Draws a voxel with the current color/texture.|
@@ -66,6 +68,8 @@ If this tool is selected, the camera is always enabled (otherwise it is only ena
 |**SHIFT + RMC**| Draws out an area and erases all voxels inside.|
 
 ### Erase Tool
+![Erase Tool](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/erase.png) 
+
 |Key|Description|
 |:--:|---|
 |**LMC**| Erase clicked voxel.|
@@ -74,7 +78,7 @@ If this tool is selected, the camera is always enabled (otherwise it is only ena
 |**SHIFT + RMC**| Draw out an area and erase all voxels that are inside and also in **the selected layer**.|
 
 ### Color Picker
-This tool allows you to select a color from existing voxels.
+![Color Picker](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/color_picker.png) This tool allows you to select a color from existing voxels.
 
 |Key|Description|
 |:--:|---|
@@ -84,7 +88,7 @@ This tool allows you to select a color from existing voxels.
 |**SHIFT + RMC**| Like LMC, but each unique color is only used once.|
 
 ### Flood Fill
-Recolor all voxels that have the same color as the selected one using the currently selected color.
+![Flood Fill](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/floodfill.png) Recolor all voxels that have the same color as the selected one using the currently selected color.
 
 |Key|Description|
 |:--:|---|
@@ -95,7 +99,7 @@ Recolor all voxels that have the same color as the selected one using the curren
 Note: In side view this works layerwise
 
 ### Color Changer Tool
-Change the color of the clicked voxel into the currently selected color.
+![Color Change](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/color_changer.png) Change the color of the clicked voxel into the currently selected color.
 
 |Key|Description|
 |:--:|---|
@@ -108,7 +112,7 @@ Change the color of the clicked voxel into the currently selected color.
 VoxelShop provides multiple selection and copy/paste/move features.
 
 ### Select Tool
-This tool allows you to select many voxels at once. Selected voxels can be batch processed using the selection tool bar.
+![]() This tool allows you to select many voxels at once. Selected voxels can be batch processed using the selection tool bar.
 
 |Key|Description|
 |:--:|---|
