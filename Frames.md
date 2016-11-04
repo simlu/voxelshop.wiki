@@ -34,8 +34,31 @@ During manipulation, the 3D cursor location is displayed in the right up corner 
 
 ## 3D View
 IMG
+This sub-window shows your creation as a whole and can be used to intuitively change voxels. The coordinate axis in the top left corner shows the current orientation of the voxel object.
 
+During manipulation, the 3D cursor location is displayed in the right up corner of the view. This provides the 3D location where you can create/remove voxel.
 
+IMG Swap the position of this sub-window with the XY View window.
+
+IMG Swap the position of this sub-window with the XZ View window.
+
+IMG Swap the position of this sub-window with the YZ View window.
+
+IMG will activate a flag to draw the wireframe of the object. This is useful for detecting holes in your creation.
+
+Note: A voxel object is optimized if it is filled with voxels!
+
+You can rotate the camera around the current rotation center by left clicking the background (or holding CTRL) and dragging the mouse. Using the right click instead will pedestal and truck the camera.
+
+IMG Reset the camera position for this sub-window.
+
+Zoom In / Zoom Out can be done also with IMG and IMG.
+
+Note: Alternatively you can use the mouse wheel.
+
+IMG allows to fill any caves in your Voxel model with Voxel. Rendering only the hull can be more efficient for the graphic engine. Works across Layers.
+
+IMG allows to remove any interior Voxel. This will usually result in smaller exported files, however Voxel engines might render the interior. Works across Layers.
 
 ##Color
 Multiple frames are related to color definition and management. You can find details [here](Colors).
