@@ -24,5 +24,10 @@ To show a certain plane in this view you can select the camera tool, press shift
 
 When working in this window the position and plane are highlighted in the 3D View.
 
+## 3D View
+IMG
+
+
+
 ##Color
 Multiple frames are related to color definition and management. You can find details [here](Colors).
