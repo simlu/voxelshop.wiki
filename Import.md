@@ -12,6 +12,7 @@ Supported formats are : "png", "jpg", "jpeg" and "bmp".
 ## Animated Image - GIF
 
 ## BINVOX
+Format Specification: [Here](http://www.patrickmin.com/binvox/binvox.html)
 
 ## KV6
 
@@ -23,11 +24,12 @@ Supported formats are : "png", "jpg", "jpeg" and "bmp".
 
 ## RAWVOX - Raw Voxel Format
 
-## VOX - Voxlap Engine File
-
 ## VOX - MagicaVoxel File
+Format: [Official](https://github.com/ephtracy/voxel-model/blob/master/MagicaVoxel-file-format-vox.txt)
 
 ## VOX - Vox Game File
+
+## VOX - Voxlap Engine File
 
 ## VXL - C&C File Format
 
