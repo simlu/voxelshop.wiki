@@ -145,8 +145,8 @@ This action deselects all currently selected and visible voxels.
 ### ![Expand Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/expand_selection.png) Expand Selection
  This action expands the selection to all Voxel with the same color as any currently selected Voxel. If no Voxel is selected it uses the currently selected color. Works across layers.
 
-### Recolor Selection
-![Recolor Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/recolor.png) This action colors all selected, visible voxels using the currently selected color.
+### ![Recolor Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/recolor.png) Recolor Selection
+ This action colors all selected, visible voxels using the currently selected color.
 
 ### ![Retexture Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/retexture.png) Retexture Selection
  This action textures all selected, visible voxels with the currently selected texture. If no texture is selected all textures are removed (and the color of the voxel is displayed again).
