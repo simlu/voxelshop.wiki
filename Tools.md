@@ -112,7 +112,7 @@ Note: In side view this works layerwise
 VoxelShop provides multiple selection and copy/paste/move features.
 
 ### Select Tool
-![]() This tool allows you to select many voxels at once. Selected voxels can be batch processed using the selection tool bar.
+![Select](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/tool_bar/select_tool.png) This tool allows you to select many voxels at once. Selected voxels can be batch processed using the selection tool bar.
 
 |Key|Description|
 |:--:|---|
@@ -124,34 +124,34 @@ VoxelShop provides multiple selection and copy/paste/move features.
 |**SHIFT + RMP + Drag**| Draw out an area to deselect all voxels inside it.|
 
 ### Cut Selection
-Copy and delete the selected, visible voxels.
+![Cut Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/cut.png)Copy and delete the selected, visible voxels.
 
 ### Copy Selection
-Copy the selected, visible voxels.
+![Copy Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/copy.png) Copy the selected, visible voxels.
 
 ### Paste Voxel
-Paste previously copied voxels into the currently selected layer.
+![Paste Voxel](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/paste.png) Paste previously copied voxels into the currently selected layer.
 
 ### Move Selection
-By dragging the selection with the mouse or using the arrow and page keys (default shortcuts), the visible selection can be moved. This action finalized the moving.
+![Move Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/finalize_move.png) By dragging the selection with the mouse or using the arrow and page keys (default shortcuts), the visible selection can be moved. This action finalized the moving.
 
 ### Clone Selection
-By dragging the selection with the mouse or using the arrow and page keys (default shortcuts), the selection can be moved. This action clones the visible selection to the new position instead of moving it.
+![Clone Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/finalize_move_as_copy.png) By dragging the selection with the mouse or using the arrow and page keys (default shortcuts), the selection can be moved. This action clones the visible selection to the new position instead of moving it.
 
 ### Deselect Selection
-This action deselects all currently selected and visible voxels.
+![Deselect Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/deselect.png) This action deselects all currently selected and visible voxels.
 
 ### Delete Selection
-This action deletes the visible and selected voxels.
+![Delete Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/delete_select.png) This action deletes the visible and selected voxels.
 
 ### Expand Selection
-This action expands the selection to all Voxel with the same color as any currently selected Voxel. If no Voxel is selected it uses the currently selected color. Works across layers.
+![Expand Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/expand_selection.png) This action expands the selection to all Voxel with the same color as any currently selected Voxel. If no Voxel is selected it uses the currently selected color. Works across layers.
 
 ### Recolor Selection
-This action colors all selected, visible voxels using the currently selected color.
+![Recolor Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/recolor.png) This action colors all selected, visible voxels using the currently selected color.
 
 ### Retexture Selection
-This action textures all selected, visible voxels with the currently selected texture. If no texture is selected all textures are removed (and the color of the voxel is displayed again).
+![Retexture Selection](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/select_bar/retexture.png) This action textures all selected, visible voxels with the currently selected texture. If no texture is selected all textures are removed (and the color of the voxel is displayed again).
 
 ## Layers Tools
 
