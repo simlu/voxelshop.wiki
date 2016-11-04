@@ -1,7 +1,7 @@
 TODO: Overview of all the frames with links to the detail pages for the frames
 
 ---
-VoxelShop is based on frames providing complementary tools to provide the best usage experience.
+VoxelShop is based on frames and complementary tools to provide the best usage experience.
 
 Frames are related to:
 - 2D and 3D Viewing/Editing
