@@ -45,3 +45,34 @@ This windows allows you to enter a color as a hex value. You can even enter shor
 ### Color Adjuster Window
 IMG
 This windows allows you to adjust the colors of all selected Voxel.
+
+### Color Picker Tool
+IMG This tool allows you to select a color from existing voxels.
+
+|Key|Description|
+|:--:|---|
+|**LMC**| Select color/texture of clicked voxel.|
+|**RMC**| Select color/texture of clicked voxel if the voxel is in **the selected layer**.|
+|**SHIFT + LMC**| Draw out an area to select the (weighted) average color of all voxels inside.|
+|**SHIFT + RMC**| Like LMC, but each unique color is only used once.|
+
+### Flood Fill Tool
+IMG Recolor all voxels that have the same color as the selected one using the currently selected color.
+
+|Key|Description|
+|:--:|---|
+|**LMC**| Fill all attached voxels with the same color with the selected color.|
+|**RMC**| Fill all attached voxels with the same color and in **the selected layer** with the selected color.|
+|**SHIFT + LMC**| Fill all voxels with the same color with the selected color.|
+|**SHIFT + RMC**| Fill all voxels with the same color and in **the selected layer** with the selected color.|
+Note: In side view this works layerwise
+
+### Color Changer Tool
+IMG Change the color of the clicked voxel into the currently selected color.
+
+|Key|Description|
+|:--:|---|
+|**LMC**| Change the color/texture of the clicked voxel. If the texture is already the selected one for the clicked side of the voxel, is is rotated.|
+|**RMC**| Change the color/texture of the clicked voxel if the voxel is in **the selected layer**. If the texture is already the selected one for the clicked side of the voxel, is is mirrored (it doesn't matter if the voxel is in **the selected layer** in this case).|
+|**SHIFT + LMC**| Draw out an area to set the color/texture of all voxels in that area.
+|**SHIFT + RMC**| Like LMC, but only considers voxels in **the selected layer**.|
