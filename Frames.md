@@ -62,3 +62,20 @@ IMG allows to remove any interior Voxel. This will usually result in smaller exp
 
 ##Color
 Multiple frames are related to color definition and management. You can find details [here](Colors).
+
+## Layers
+3D model creation is made usually with multiple parts and the process is easier with this separation feature. In VoxelShop, this is called **Layer**.
+
+You can create multiple layers and restrict tool usage to selected layer.
+
+IMG
+
+Layers can be hidden to efficiently work on large projects with many voxels. They furthermore allow for easy modularity. You can conveniently swap parts of existing objects by hiding them and then creating a replacement in a new layer.
+
+Layers can be renamed by double clicking them and their visibility can be changed by clicking the visibility information (right column). A single click onto the layer name will select the layer.
+
+IMG This action will merge all visible layers into a new layer.
+IMG This action will move the currently selected layer one row down.
+IMG This action will move the currently selected layer one row up.
+IMG This action will delete the currently selected layer.
+IMG This action will add a new layer. You can rename layers by double clicking their name.
