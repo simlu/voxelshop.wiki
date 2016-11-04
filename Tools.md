@@ -9,7 +9,7 @@ You can have a quick overview of all keys [here](Keys).
 ## Environment Tool
 The creation environment can be configured with lighting, display helpers like borders or grid, background color...
 
-### Lighting Modes
+### ![Dynamic Lighting](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/option_bar/light.png) Lighting Modes
 Choose between two different light modes:
 
 - **Static lighting** will place two light sources around the object.
@@ -17,7 +17,7 @@ Choose between two different light modes:
 
 While working on voxels, the dynamic lighting is usually preferred.
 
-Modes can be toggled with ![Dynamic Lighting](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/option_bar/light.png).
+Modes can be toggled with .
 
 ### Render Quality
 ![Render Quality](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/bars/option_bar/quality.png) Change the rendering quality.
