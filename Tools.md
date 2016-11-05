@@ -6,6 +6,8 @@ VoxelShop tools are available with related toolbars or keys activation (keyboard
 
 You can have a quick overview of all keys [here](Keys).
 
+Each frames provide a dynamic help icon **?** in the title bar. You can click on it and then move your mouse to desired element to get documentation related to it.
+
 ## Environment Tool
 The creation environment can be configured with lighting, display helpers like borders or grid, background color...
 
@@ -41,8 +43,8 @@ the icon.
  If this flag is active, every action that affects voxels is mirrored. This is useful for creating symmetric objects.
 **IMPORTANT**: The feature is still experimental.
 
-### Background Color
-![]() Select the background color for the viewing ports, i.e. side views and 3D View. This is helpful to get better contrast between the voxels and the background.
+### ![Background Color](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/mainview/color_bg.png) Background Color
+Select the background color for the viewing ports, i.e. side views and 3D View. This is helpful to get better contrast between the voxels and the background.
 
 The color selection is done with a predefined color wheel.
 
