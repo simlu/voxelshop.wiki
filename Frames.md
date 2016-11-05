@@ -80,9 +80,13 @@ Layers can be hidden to efficiently work on large projects with many voxels. The
 Layers can be renamed by double clicking them and their visibility can be changed by clicking the visibility information (right column). A single click onto the layer name will select the layer.
 
 ![Merge](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/layer/merge.png) Merge all visible layers into a new layer.
+
 ![Down](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/layer/move_down.png) Move the currently selected layer one row down.
+
 ![Up](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/layer/move_up.png) Move the currently selected layer one row up.
+
 ![Remove](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/layer/remove.png) Delete the currently selected layer.
+
 ![Add](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/layer/add.png) Add a new layer. You can rename layers by double clicking their name.
 
 ## Shortcut Manager
