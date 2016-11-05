@@ -17,18 +17,18 @@ VoxelShop provides 3 views for the main 3D axis:
 - Left - YZ View
 
 Each view shows one slice of your model in the corresponding axis.
-You can change the plane level with IMG and IMG to respectively going forward or backward.
-You can reset the plane to the origin one with IMG.
+You can change the plane level with ![]() and ![]() to respectively going forward or backward.
+You can reset the plane to the origin one with ![]().
 
 You can pedestal and truck the camera by pressing CTRL and dragging the mouse.
-To reset the view you can click on IMG.
-Zoom In / Zoom Out can be done also with IMG and IMG.
+To reset the view you can click on ![]().
+Zoom In / Zoom Out can be done also with ![]() and ![]().
 
 To show a certain plane in this view you can select the camera tool, press shift and click a voxel in the 3D View that is in the plane that you want to display.
 
-When working in this window the position and plane are highlighted in the 3D View. You can align the 3D view with the current plane with IMG.
+When working in this window the position and plane are highlighted in the 3D View. You can align the 3D view with the current plane with ![]().
 
-During edition it could be necessary to have the plane view maximized. You can then switch with the 3D view with IMG. The current plane view is replaced by the 3D one.
+During edition it could be necessary to have the plane view maximized. You can then switch with the 3D view with ![](). The current plane view is replaced by the 3D one.
 
 During manipulation, the 3D cursor location is displayed in the right up corner of the view. This provides the 3D location where you can create/remove voxel.
 
@@ -38,27 +38,27 @@ This sub-window shows your creation as a whole and can be used to intuitively ch
 
 During manipulation, the 3D cursor location is displayed in the right up corner of the view. This provides the 3D location where you can create/remove voxel.
 
-IMG Swap the position of this sub-window with the XY View window.
+![]() Swap the position of this sub-window with the XY View window.
 
-IMG Swap the position of this sub-window with the XZ View window.
+![]() Swap the position of this sub-window with the XZ View window.
 
-IMG Swap the position of this sub-window with the YZ View window.
+![]() Swap the position of this sub-window with the YZ View window.
 
-IMG will activate a flag to draw the wireframe of the object. This is useful for detecting holes in your creation.
+![]() will activate a flag to draw the wireframe of the object. This is useful for detecting holes in your creation.
 
 Note: A voxel object is optimized if it is filled with voxels!
 
 You can rotate the camera around the current rotation center by left clicking the background (or holding CTRL) and dragging the mouse. Using the right click instead will pedestal and truck the camera.
 
-IMG Reset the camera position for this sub-window.
+![]() Reset the camera position for this sub-window.
 
-Zoom In / Zoom Out can be done also with IMG and IMG.
+Zoom In / Zoom Out can be done also with ![]() and ![]().
 
-Note: Alternatively you can use the mouse wheel.
+> Note: Alternatively you can use the mouse wheel.
 
-IMG allows to fill any caves in your Voxel model with Voxel. Rendering only the hull can be more efficient for the graphic engine. Works across Layers.
+![]() allows to fill any caves in your Voxel model with Voxel. Rendering only the hull can be more efficient for the graphic engine. Works across Layers.
 
-IMG allows to remove any interior Voxel. This will usually result in smaller exported files, however Voxel engines might render the interior. Works across Layers.
+![]() allows to remove any interior Voxel. This will usually result in smaller exported files, however Voxel engines might render the interior. Works across Layers.
 
 ##Color
 Multiple frames are related to color definition and management. You can find details [here](Colors).
@@ -76,11 +76,11 @@ Layers can be hidden to efficiently work on large projects with many voxels. The
 
 Layers can be renamed by double clicking them and their visibility can be changed by clicking the visibility information (right column). A single click onto the layer name will select the layer.
 
-IMG This action will merge all visible layers into a new layer.
-IMG This action will move the currently selected layer one row down.
-IMG This action will move the currently selected layer one row up.
-IMG This action will delete the currently selected layer.
-IMG This action will add a new layer. You can rename layers by double clicking their name.
+![]() This action will merge all visible layers into a new layer.
+![]() This action will move the currently selected layer one row down.
+![]() This action will move the currently selected layer one row up.
+![]() This action will delete the currently selected layer.
+![]() This action will add a new layer. You can rename layers by double clicking their name.
 
 ## Shortcut Manager
 IMG
