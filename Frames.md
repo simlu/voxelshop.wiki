@@ -21,12 +21,12 @@ You can change the plane level with ![Move In](https://github.com/simlu/voxelsho
 You can reset the plane to the origin one with ![Origin](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/sideview/make_zero.png).
 
 You can pedestal and truck the camera by pressing CTRL and dragging the mouse.
-To reset the view you can click on ![]().
-Zoom In / Zoom Out can be done also with ![]() and ![]().
+To reset the view you can click on ![Reset](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/sideview/reset.png).
+Zoom In / Zoom Out can be done also with ![Plus](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/sideview/plus.png) and ![Minus](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/sideview/minus).
 
-To show a certain plane in this view you can select the camera tool, press shift and click a voxel in the 3D View that is in the plane that you want to display.
+To show a specific plane in this view you can select the camera tool, press shift and click a voxel in the 3D View that is in the plane that you want to display.
 
-When working in this window the position and plane are highlighted in the 3D View. You can align the 3D view with the current plane with ![]().
+When working in this window the position and plane are highlighted in the 3D View. You can align the 3D view with the current plane with ![Align](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/sideview/align.png).
 
 During edition it could be necessary to have the plane view maximized. You can then switch with the 3D view with ![](). The current plane view is replaced by the 3D one.
 
