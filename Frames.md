@@ -17,8 +17,8 @@ VoxelShop provides 3 views for the main 3D axis:
 - Left - YZ View
 
 Each view shows one slice of your model in the corresponding axis.
-You can change the plane level with ![]() and ![]() to respectively going forward or backward.
-You can reset the plane to the origin one with ![]().
+You can change the plane level with ![Move In](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/sideview/move_in.png) and ![Move out](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/sideview/move_out.png) to respectively going forward or backward.
+You can reset the plane to the origin one with ![Origin](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/sideview/make_zero.png).
 
 You can pedestal and truck the camera by pressing CTRL and dragging the mouse.
 To reset the view you can click on ![]().
