@@ -38,15 +38,7 @@ This sub-window shows your creation as a whole and can be used to intuitively ch
 
 During manipulation, the 3D cursor location is displayed in the right up corner of the view. This provides the 3D location where you can create/remove voxel.
 
-![XY](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/view/xySwap.png) Swap the position of this sub-window with the XY View window.
-
-![XZ](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/view/xzSwap.png) Swap the position of this sub-window with the XZ View window.
-
-![YZ](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/view/yzSwap.png) Swap the position of this sub-window with the YZ View window.
-
-![Wireframe](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/mainview/wireframe.png) will activate a flag to draw the wireframe of the object. This is useful for detecting holes in your creation.
-
-> Note: A voxel object is optimized if it is filled with voxels!
+### Manipulation
 
 You can rotate the camera around the current rotation center by left clicking the background (or holding CTRL) and dragging the mouse. Using the right click instead will pedestal and truck the camera.
 
@@ -56,9 +48,22 @@ Zoom In / Zoom Out can be done also with ![Plus](https://github.com/simlu/voxels
 
 > Note: Alternatively you can use the mouse wheel.
 
+### Optimisation
+
+![Wireframe](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/mainview/wireframe.png) will activate a flag to draw the wireframe of the object. This is useful for detecting holes in your creation.
+
+> Note: A voxel object is optimized if it is filled with voxels!
+
 ![Fill](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/mainview/fill.png) allows to fill any caves in your Voxel model with Voxel. Rendering only the hull can be more efficient for the graphic engine. Works across Layers.
 
 ![Hollow](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/mainview/hollow.png) allows to remove any interior Voxel. This will usually result in smaller exported files, however Voxel engines might render the interior. Works across Layers.
+
+### View Swapping
+![XY](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/view/xySwap.png) Swap the position of this sub-window with the XY View window.
+
+![XZ](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/view/xzSwap.png) Swap the position of this sub-window with the XZ View window.
+
+![YZ](https://github.com/simlu/voxelshop/blob/master/PS4k/resource/img/framebars/view/yzSwap.png) Swap the position of this sub-window with the YZ View window.
 
 ##Color
 Multiple frames are related to color definition and management. You can find details [here](Colors).
@@ -69,8 +74,6 @@ IMG
 3D model creation is made usually with multiple parts and the process is easier with this separation feature. In VoxelShop, this is called **Layer**.
 
 You can create multiple layers and restrict tool usage to selected layer.
-
-IMG
 
 Layers can be hidden to efficiently work on large projects with many voxels. They furthermore allow for easy modularity. You can conveniently swap parts of existing objects by hiding them and then creating a replacement in a new layer.
 
