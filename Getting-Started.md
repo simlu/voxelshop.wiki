@@ -1,1 +1,0 @@
-TODO: Where to download, quick introduction / overview, quick introduction video
